@@ -1,0 +1,4 @@
+npm install
+npm run android:init     # أول مرة فقط — يضيف مجلد android/
+npm run android:sync     # build + cap sync
+npm run android:apk      # ينتج app-debug.apk
